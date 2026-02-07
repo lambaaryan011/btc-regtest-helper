@@ -1,0 +1,28 @@
+{
+    "name": "btc-regtest-helper",
+    "version": "1.0.0",
+    "description": "Developer CLI tool for Bitcoin Core regtest mode",
+    "main": "index.js",
+    "bin": {
+      "btc-helper": "./index.js"
+    },
+    "scripts": {
+      "start": "node index.js",
+      "test": "echo \"Manual testing required against bitcoind regtest\""
+    },
+    "keywords": [
+      "bitcoin",
+      "regtest",
+      "cli",
+      "developer-tools",
+      "bitcoin-core"
+    ],
+    "author": "",
+    "license": "MIT",
+    "engines": {
+      "node": ">=18.0.0"
+    },
+    "dependencies": {
+      "commander": "^11.1.0"
+    }
+  }
